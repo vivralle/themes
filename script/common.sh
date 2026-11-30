@@ -46,11 +46,9 @@ function reloading {
     swaync-client -rs
 
     if [ "$selected" = "Skirk" ]; then
-        eww open userinfo
-        pkill -SIGUSR2 waybar || waybar &
+        eww open userinfo ; eww open bar
         exit 0
     fi
 
-    eww open userinfo ; eww open yearbox ; eww open monthbox ; eww open daybox ; eww open todaybox ; eww open powermenu
-    pkill -SIGUSR2 waybar || waybar &
+    eww open bar ; eww open userinfo ; eww open yearbox ; eww open monthbox ; eww open daybox ; eww open todaybox ; eww open powermenu
 }
