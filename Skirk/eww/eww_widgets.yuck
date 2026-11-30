@@ -1,0 +1,269 @@
+(include "/home/viv/.config/themes/script/eww-yuck/eww_vars.yuck")
+
+(defwidget daybox []
+  (box :height "100" :width "100" :halign "center" :valign "center" :class "container"
+    (label :class "label"  :text DAY)
+  )
+)
+
+(defwidget monthbox []
+  (box :height "100" :width "100" :halign "center" :valign "center" :class "container"
+    (label :class "label"  :text MONTH)
+  )
+)
+
+(defwidget todaybox []
+  (box :height "100" :width "300" :halign "center" :valign "center" :class "container"
+    (label :class "label"  :text TODAY)
+  )
+)
+
+(defwidget yearbox []
+  (box :height "100" :width "100" :halign "center" :valign "center" :class "container"
+    (label :class "label"  :text YEAR)
+  )
+)
+
+(defwidget userinfobox []
+  (centerbox :height "100" :width "340" :halign "center" :valign "center" :class "userinfo-parent"
+    (box :height "100" :width "113" :halign "center" :valign "center" :class "userinfo-child"
+      (button :onclick "eww close themebox || eww open themebox" :class "button"
+        (label :class "icon-label"  :text "⌘")
+      )
+    )
+    (box :height "100" :width "113" :halign "center" :valign "center" :class "userinfo-child"
+      (button :onclick "~/.config/themes/script/eww-scripts/Days.sh"  :class "button"
+        (label :class "icon-label"  :text "⌚︎")
+      )
+    )
+    (box :height "100" :width "113" :halign "center" :valign "center" :class "userinfo-child"
+      (button :onclick "eww open powermenu" :class "button"
+        (label :class "icon-label"  :text "⭘")
+      )
+    )
+  )
+)
+
+(defwidget powermenu []
+  (centerbox :height "100" :width "340" :halign "center" :valign "center" :class "userinfo-parent"
+    (box :height "100" :width "113" :halign "center" :valign "center" :class "userinfo-child"
+      (button :onclick "systemctl poweroff" :class "button"
+        (label :class "icon-label"  :text "⏻")
+      )
+    )
+    (box :height "100" :width "113" :halign "center" :valign "center" :class "userinfo-child"
+      (button :onclick "systemctl suspend"  :class "button"
+        (label :class "icon-label"  :text "⏾")
+      )
+    )
+    (box :height "100" :width "113" :halign "center" :valign "center" :class "userinfo-child"
+      (button :onclick "eww close powermenu" :class "button"
+        (label :class "icon-label"  :text "⨯")
+      )
+    )
+  )
+)
+
+; ----------------------------------------------------------------------------------------------------------
+; ----------------------------------------------------------------------------------------------------------
+
+(defwidget themebox []
+  (box :orientation "h" :space-evenly false :halign "center" :valign "center" :class "userinfo-parent"
+    (box :height "100" :width "113" :halign "center" :valign "center" :class "userinfo-child"
+      (button :onclick "eww close themebox; setsid -f ~/.config/themes/script/switch.sh Autumn" :class "button"
+        (label :class "icon-label"  :text "ꕤ")
+      )
+    )
+    (box :height "100" :width "113" :halign "center" :valign "center" :class "userinfo-child"
+      (button :onclick "eww close themebox; setsid -f ~/.config/themes/script/switch.sh Rain" :class "button"
+        (label :class "icon-label"  :text "🌢")
+      )
+    )
+    (box :height "100" :width "113" :halign "center" :valign "center" :class "userinfo-child"
+      (button :onclick "eww close themebox; setsid -f ~/.config/themes/script/switch.sh Clovers" :class "button"
+        (label :class "icon-label"  :text "☘︎")
+     )
+    )
+    (box :height "100" :width "113" :halign "center" :valign "center" :class "userinfo-child"
+      (button :onclick "eww close themebox; setsid -f ~/.config/themes/script/switch.sh Robin" :class "button"
+        (label :class "icon-label"  :text "♪✩")
+      )
+    )
+    (box :height "100" :width "113" :halign "center" :valign "center" :class "userinfo-child"
+      (button :onclick "eww close themebox; setsid -f ~/.config/themes/script/switch.sh Void" :class "button"
+        (label :class "icon-label"  :text "☾⋆")
+      )
+    )
+    (box :height "100" :width "113" :halign "center" :valign "center" :class "userinfo-child"
+      (button :onclick "eww close themebox; setsid -f ~/.config/themes/script/switch.sh Skirk" :class "button"
+        (label :class "icon-label"  :text "❅")
+      )
+    )
+  )
+)
+
+; ----------------------------------------------------------------------------------------------------------
+; ----------------------------------------------------------------------------------------------------------
+
+
+
+(defwidget controlbox []
+  (box :width 500 :halign "center" :valign "center" :orientation "v" :space-evenly false :class "image-parent"
+    (box :hexpand true :halign "fill" :valign "fill" :orientation "v" :space-evenly false :class "test"
+      (box :hexpand true :halign "fill" :valign "fill" :orientation "v" :space-evenly false :class "tesstt-parent"
+        (box :vexpand true :valign "fill" :class "fuckit-margin"
+          (label :class "label" :text "󰣇 The Control Panel 󰣇")
+        )
+      )
+    )
+    (box :height 200 :halign "fill" :valign "start" :orientation "h" :space-evenly false :class "tesstt-parent"
+      (box :hexpand true :halign "fill" :valign "fill" :orientation "v" :space-evenly false :class "test"
+        (box :vexpand true :valign "fill" :class "test"
+          (label :class "label" :text "G'day!")
+        )
+        (box :vexpand true :valign "fill" :class "test"
+          (label :class "label" :text TODAY :hexpand true :halign "center")
+        )
+        (box :vexpand true :valign "fill" :class "test"
+          (label :class "label" :text "-Vivralle" :hexpand true :halign "center")
+        )
+        (box :vexpand true :valign "fill" :class "test"
+          (label :class "label-a" :text "Explosive Aro/Ace popsicle :3" :hexpand true :halign "center")
+        )
+      )
+      (box :hexpand true :halign "fill" :valign "fill" :orientation "v" :space-evenly false :class "test"
+        (image :path "/home/viv/.config/themes/images/AA.png" :image-width 150 :image-height 150 :halign "end" :valign "start" :class "fuckit-margin")
+      )
+    )
+    (box :class "tesstt-parent" :height 200 :vexpand true :orientation "v" :space-evenly false
+    (label :class "cava" :vexpand true :hexpand true :halign "center" :show-truncated false :text cavabars)
+    (label :class "label-a" :text track)
+      (box :class "slider-row" :orientation "h" :halign "center" :space-evenly false :spacing 12
+          (button :onclick "playerctl previous" :class "buttonB"
+            (label :class "label" :text "⏮")
+          )
+          (button :onclick "playerctl play-pause" :class "buttonB"
+            (label :class "label" :text "⏯")
+          )
+          (button :onclick "playerctl next" :class "buttonB"
+            (label :class "label" :text "⏭")
+          )
+          (button :onclick "~/.config/themes/script/eww-scripts/songs.sh" :class "buttonB"
+            (label :class "label" :text "♥︎")
+          )
+      )
+      (box :class "test" :orientation "v" :space-evenly false :spacing 6
+        (box :class "slider-row" :orientation "h" :space-evenly false
+          (label :class "label-b" :text "  󰕾 ")
+          (scale :class "slider" :hexpand true :min 0 :max 100 :value vol :onchange "wpctl set-volume @DEFAULT_AUDIO_SINK@ {}%")
+        )
+        (box :class "slider-row" :orientation "h" :space-evenly false
+          (label :class "label-b" :text "☀︎")
+          (scale :class "slider" :hexpand true :min 0 :max 100 :value bright :onchange "brightnessctl set {}%")
+        )
+      )
+    )
+    (box :orientation "h" :space-evenly false :halign "center" :valign "center" :class "test"
+      (box :height "100" :width "500" :halign "center" :valign "center" :class "tesstt-parent"
+        (button :onclick "eww close controlbox; setsid -f ~/.config/themes/script/switch.sh Autumn" :class "buttonA"
+          (label :class "icon-label"  :text "ꕤ")
+        )
+        (button :onclick "eww close controlbox; setsid -f ~/.config/themes/script/switch.sh Rain" :class "buttonA"
+          (label :class "icon-label"  :text "🌢")
+        )
+        (button :onclick "eww close controlbox; setsid -f ~/.config/themes/script/switch.sh Robin" :class "buttonA"
+          (label :class "icon-label"  :text "♪")
+        )
+        (button :onclick "eww close controlbox; setsid -f ~/.config/themes/script/switch.sh Skirk" :class "buttonA"
+          (label :class "icon-label"  :text "❅")
+        )
+        (button :onclick "eww close controlbox; setsid -f ~/.config/themes/script/switch.sh Void" :class "buttonA"
+          (label :class "icon-label"  :text "☾")
+        )
+        (button :onclick "eww close controlbox; setsid -f ~/.config/themes/script/switch.sh Clovers" :class "buttonA"
+          (label :class "icon-label"  :text "☘︎")
+        )
+      )
+    )
+    (box :orientation "h" :space-evenly false :halign "center" :valign "center" :class "test"
+      (box :height "100" :width "500" :halign "center" :valign "center" :class "tesstt-parent"
+        (button :onclick "systemctl poweroff" :class "buttonA"
+          (label :class "icon-label"  :text "⏻")
+        )
+        (button :onclick "systemctl suspend" :class "buttonA"
+          (label :class "icon-label"  :text "⏾")
+        )
+        (button :onclick "systemctl reboot" :class "buttonA"
+          (label :class "icon-label"  :text "⟲")
+        )
+        (button :onclick "setsid -f ~/.config/themes/script/eww-scripts/lock.sh" :class "buttonA"
+          (label :class "icon-label"  :text "🔒︎")
+        )
+        (button :onclick "setsid -f ~/.config/themes/script/eww-scripts/bluelight.sh" :class "buttonA"
+          (label :class "icon-label"  :text "󰖔")
+        )
+        (button :onclick 'grim -g "$(slurp)"' :class "buttonA"
+          (label :class "icon-label"  :text "⛶")
+        )
+        (button :onclick "swaync-client -t" :class "buttonA"
+          (label :class "icon-label"  :text "🕭")
+        )
+      )
+    )
+  )
+)
+
+; ----------------------------------------------------------------------------------------------------------
+; ----------------------------------------------------------------------------------------------------------
+
+
+(defwidget workspaces []
+  (box :orientation "h" :space-evenly false :spacing 4 :class "ws" :halign "start"
+    (for i in "[1,2,3,4,5,6]"
+      (button :onclick `hyprctl dispatch 'hl.dsp.focus({ workspace = "${i}" })'` :class "ws ${active-ws == i ? 'active' : ''}"
+        (label :class "ws-text" :text i)
+      )
+    )
+  )
+)
+
+(defwidget my-bar []
+  (box :orientation "h" :class "bar-parent"
+    (box :orientation "h" :space-evenly false :halign "fill" :hexpand true :valign "center" :class "bar-parent"
+      (button :onclick "eww close controlbox || eww open controlbox" :class "test"
+        (label :class "button-bar"  :text "⃢")
+      )  
+      (box :orientation "h" :space-evenly false :halign "start" :valign "center" :class "bar-parent"
+        (workspaces)
+      )
+      (box :orientation "h" :space-evenly false :halign "start" :valign "center" :hexpand true :class "test"
+        (label :class "text-bar" :text track :tooltip fulltrack :show-truncated false :limit-width 15)
+      )
+    )
+    (box :orientation "h" :space-evenly false :halign "center" :valign "center" :class "bar-parent"
+      (box :class "slider-row" :orientation "h" :halign "center" :space-evenly false :spacing 12
+        (label :class "text-bar" :text TIME :tooltip "${TODAY} ${DAY} ${MONTH} ${YEAR}")
+      )
+    )
+    (box :orientation "h" :space-evenly false :halign "end" :valign "center" :class "bar-parent"
+      (button :onclick "playerctl previous" :class "buttonB"
+        (label :class "text-bar" :text "󰒮")
+      )
+      (button :onclick "playerctl play-pause" :class "buttonB"
+        (label :class "text-bar" :text "󰐊")
+      )
+      (button :onclick "playerctl next" :class "buttonB"
+        (label :class "text-bar" :text "󰒭")
+      )
+      (button :onclick "~/.config/themes/script/eww-scripts/songs.sh" :class "buttonB"
+        (label :class "text-bar" :text "♥︎")
+      )
+      (label :class "text-bar" :text "󰻠 ${round(EWW_CPU.avg, 0)}%")
+      (label :class "text-bar" :text "󰍛 ${round(EWW_RAM.used_mem_perc, 0)}%")
+      (label :class "text-bar" :text "󱈑 ${EWW_BATTERY.BAT0.capacity}%")
+      (button :onclick "swaync-client -t" :class "test"
+        (label :class "button-bar"  :text "🕭")
+      )
+    )
+  )
+)
