@@ -9,3 +9,4 @@
 (deflisten track
   "playerctl --follow metadata --format '{{title}} - {{artist}}' 2>/dev/null")
 (deflisten cavabars "~/.config/themes/script/eww-scripts/cava.sh")
+(deflisten track :initial "" "/home/viv/.config/themes/script/eww-scripts/track.sh")
