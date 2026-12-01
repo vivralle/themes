@@ -221,15 +221,15 @@
 
 (defwidget my-bar []
   (box :orientation "h" :class "bar-parent"
-    (box :orientation "h" :space-evenly false :halign "fill" :hexpand true :valign "center" :class "bar-parent"
+    (box :orientation "h" :space-evenly false :halign "fill" :hexpand true :valign "center" :class "tesst"
       (button :onclick "eww close controlbox || eww open controlbox" :class "test"
         (label :class "button-bar"  :text "⃢")
       )  
       (box :orientation "h" :space-evenly false :halign "start" :valign "center" :class "bar-parent"
         (workspaces)
       )
-      (box :orientation "h" :space-evenly false :halign "start" :valign "center" :hexpand true :class "test"
-        (label :class "text-bar" :text track :tooltip fulltrack :show-truncated false :limit-width 15)
+      (box :orientation "h" :space-evenly true :halign "start" :valign "center" :hexpand true :class "bar-parent"
+        (label :class "text-bar" :text track :tooltip fulltrack)
       )
     )
     (box :orientation "h" :space-evenly false :halign "center" :valign "center" :class "bar-parent"
@@ -251,6 +251,7 @@
         (label :class "text-bar" :text "♥︎")
       )
       (label :class "text-bar" :text "󰻠 ${round(EWW_CPU.avg, 0)}%")
+      (systray :class "bar-parent" :spacing 8 :icon-size 22 :orientation "h" :prepend-new true)
       (label :class "text-bar" :text "󰍛 ${round(EWW_RAM.used_mem_perc, 0)}%")
       (label :class "text-bar" :text "󱈑 ${EWW_BATTERY.BAT0.capacity}%")
       (button :onclick "swaync-client -t" :class "test"
