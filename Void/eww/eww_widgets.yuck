@@ -133,7 +133,7 @@
     )
     (box :class "tesstt-parent" :height 200 :vexpand true :orientation "v" :space-evenly false
     (label :class "cava" :vexpand true :hexpand true :halign "center" :show-truncated false :text cavabars)
-    (label :class "label-a" :text track)
+    (label :class "label-a" :text fulltrack)
       (box :class "slider-row" :orientation "h" :halign "center" :space-evenly false :spacing 12
           (button :onclick "playerctl previous" :class "buttonB"
             (label :class "label" :text "⏮")
